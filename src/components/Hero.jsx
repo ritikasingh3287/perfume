@@ -2,13 +2,14 @@ import React, { useState } from "react";
 import "./Hero.css";
 
 const images = [
-  "/images/perfume1.png",
-  "/images/perfume2.png",
-  "/images/perfume3.png",
-  "/images/perfume4.png",
-  "/images/perfume5.png",
-  "/images/perfume6.png",
+  "images/perfume1.png",
+  "images/perfume2.png",
+  "images/perfume3.png",
+  "images/perfume4.png",
+  "images/perfume5.png",
+  "images/perfume6.png",
 ];
+
 
 const TOTAL_SLICES = 7;
 const DURATION = 900;
